@@ -1,3 +1,3 @@
 # speedrun
 
-Test the effectiveness of [Measles](https://github.com/biobuddies/measles).
+Test the effectiveness of [Meek](https://github.com/biobuddies/meek).
